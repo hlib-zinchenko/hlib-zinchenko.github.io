@@ -187,6 +187,12 @@
     "https://github.com/hlib-zinchenko/Hlibz.Redoc",
     "https://github.com/hlib-zinchenko/Hlibz.McpDocs.AspNetCore",
     "https://github.com/hlib-zinchenko/dotnet-guardrails",
+    "https://github.com/hlib-zinchenko/Hlibz.Results",
+    "https://github.com/hlib-zinchenko/Hlibz.UseCases",
+    "https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints",
+    "https://github.com/hlib-zinchenko/Hlibz.OpenApi",
+    "https://github.com/hlib-zinchenko/Hlibz.Paging",
+    "https://github.com/hlib-zinchenko/Hlibz.XmlDocs",
     "https://karbka.com/",
   ];
   document.getElementById("random-site").addEventListener("click", (e) => {

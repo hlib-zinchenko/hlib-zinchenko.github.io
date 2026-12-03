@@ -41,8 +41,8 @@
       <h1>Hlib Zinchenko</h1>
       <p class="role">Senior .NET backend engineer</p>
       <p class="lede">
-        10+ years of building web products from scratch to production, most recently as a backend lead and
-        startup co-founder. I turn stalled or messy systems into maintainable modular monoliths and work beyond
+        10+ years of building web products from scratch to production, most recently rescuing a Ruby-to-.NET
+        platform rewrite and co-founding a fintech startup. I turn stalled or messy systems into maintainable modular monoliths and work beyond
         code: client CTOs, estimates, hiring. I ship with AI daily.
       </p>
       <nav class="links" aria-label="Contact and profiles">
@@ -58,14 +58,14 @@
       <ul class="now">
         <li>
           <strong>Co-founder &amp; lead engineer</strong> of a pre-launch consumer fintech product:
-          a .NET 10 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
+          a .NET 11 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
         </li>
         <li>
-          <strong>Part-time at Developex</strong>: backend lead on an AI chat for a B2B client, using MCP,
-          plus the frontend.
+          <strong>Part-time at Developex</strong>: building a .NET MCP server for a B2B client, used from the
+          desktop AI chat its people already have (Claude, ChatGPT, Goose), plus the web frontend.
         </li>
         <li>
-          <strong>Not actively looking.</strong>
+          <strong>Not actively looking for a new job.</strong>
         </li>
       </ul>
     </section>
@@ -108,7 +108,7 @@
           <div><strong>Bachelor's degree</strong> · Computer Science, Kremenchuk Mykhailo Ostrohradskyi National University</div>
         </li>
       </ol>
-      <p class="languages">Ukrainian (native) · English (B2, Upper-Intermediate)</p>
+      <p class="languages">Ukrainian (native) · English (professional working proficiency: client CTO calls, on-site work in the US)</p>
     </section>
 
     <section aria-labelledby="work">
@@ -166,7 +166,7 @@
         <p>
           Your team's conventions, enforced on the EF Core model. If an entity breaks one, the model fails
           to build, at startup or in a unit test. 14 rules plus DDD aggregate boundaries,
-          EF Core 8–10, tested on PostgreSQL, SQL Server, SQLite and MySQL.
+          EF Core 8–11, tested on PostgreSQL, SQL Server, SQLite and MySQL.
         </p>
         <p class="meta">
           <span>EF Core</span>
@@ -179,7 +179,7 @@
         <p>
           Roslyn analyzers for the shape of a type, based on what it inherits or implements. Endpoints sealed
           and internal, a dedicated interface per handler, entities without public setters, immutable value
-          objects. Configured in <code>.editorconfig</code>, reported while you type.
+          objects. Configured in <code>.editorconfig</code>, reported while you type, most with a code fix.
         </p>
         <p class="meta">
           <span>Roslyn</span>
@@ -190,9 +190,9 @@
       <article class="project">
         <h3><a href="https://github.com/hlib-zinchenko/Hlibz.Redoc">Hlibz.Redoc</a></h3>
         <p>
-          ReDoc API docs for ASP.NET Core: a dark theme and a document picker for the Swashbuckle and
-          Redoc.AspNetCore pages you already serve, or a standalone ReDoc 3 host with per-document
-          authorization, a strict CSP and no third-party requests.
+          ReDoc 3 for ASP.NET Core, served by your own app: a "Try it" console, per-document authorization,
+          a picker for several OpenAPI documents, a strict CSP and no third-party requests. Adapters bring a
+          dark theme and the same picker to the Swashbuckle and Redoc.AspNetCore pages you already serve.
         </p>
         <p class="meta">
           <span>ASP.NET Core</span>
@@ -204,8 +204,8 @@
         <h3><a href="https://github.com/hlib-zinchenko/Hlibz.McpDocs.AspNetCore">Hlibz.McpDocs.AspNetCore</a></h3>
         <p>
           A ReDoc-style documentation page for an MCP server hosted in ASP.NET Core, generated from the tools,
-          prompts and resources already registered. Connect snippets for common MCP clients, <code>[Authorize]</code>
-          honoured per viewer, and exports for agents.
+          prompts and resources already registered. Connect snippets for common MCP clients, an opt-in try-it
+          console, <code>[Authorize]</code> honoured per viewer, and exports for agents.
         </p>
         <p class="meta">
           <span>MCP · ASP.NET Core</span>
@@ -223,6 +223,25 @@
         <p class="meta">
           <span>.NET 10 · Roslyn</span>
           <a href="https://github.com/hlib-zinchenko/dotnet-guardrails">Source</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Building blocks for new APIs</h3>
+        <p>
+          Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All six run
+          in the fintech product.
+        </p>
+        <ul class="blocks">
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.Results">Hlibz.Results</a>: the Result pattern, with error codes and one error body for every failure</li>
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.UseCases">Hlibz.UseCases</a>: one use case, one handler, called from HTTP endpoints, MCP tools, gRPC and jobs alike</li>
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints">Hlibz.MinimalApi.Endpoints</a>: one class per minimal API endpoint, mapped for you</li>
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.OpenApi">Hlibz.OpenApi</a>: XML docs, strongly-typed IDs, validation 400s and auth locks in your OpenAPI document</li>
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.Paging">Hlibz.Paging</a>: paging and sorting, where one EF Core call sorts, counts and loads the page</li>
+          <li><a href="https://github.com/hlib-zinchenko/Hlibz.XmlDocs">Hlibz.XmlDocs</a>: XML doc comments as API descriptions, in the same words in OpenAPI and MCP tool schemas</li>
+        </ul>
+        <p class="meta">
+          <span>.NET 11 · ASP.NET Core</span>
         </p>
       </article>
     </section>
@@ -252,7 +271,7 @@
         <dt>Testing</dt><dd>xUnit, Testcontainers, Moq</dd>
         <dt>Integrations</dt><dd>Auth0, Stripe, Stream (delivery aggregators), Firebase, SendGrid, Plivo</dd>
         <dt>Frontend</dt><dd>TypeScript, Vue.js (logic side), React (web and admin apps shipped with Claude Code)</dd>
-        <dt>AI</dt><dd>Claude Code agentic workflows, LLM-powered features</dd>
+        <dt>AI</dt><dd>Claude Code agentic workflows, MCP, LLM-powered features</dd>
       </dl>
     </section>
 

@@ -1,6 +1,6 @@
 # Hlib Zinchenko
 
-> Hlib Zinchenko is a Senior .NET backend engineer from Kyiv, Ukraine, with 10+ years of building web products from scratch to production, most recently as a backend lead and startup co-founder. I turn stalled or messy systems into maintainable modular monoliths, work beyond code (client CTOs, estimates, hiring) and ship with AI daily. Not actively looking.
+> Hlib Zinchenko is a Senior .NET backend engineer from Kyiv, Ukraine, with 10+ years of building web products from scratch to production, most recently rescuing a Ruby-to-.NET platform rewrite and co-founding a fintech startup. I turn stalled or messy systems into maintainable modular monoliths, work beyond code (client CTOs, estimates, hiring) and ship with AI daily. Not actively looking for a new job.
 
 The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full of jokes, games and recipes. Everything career-related on it is true, but this file and https://hzinchenko.com/business/ give the same facts without the jokes.
 
@@ -8,8 +8,8 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 - Title: Senior .NET backend engineer
 - Location: Kyiv, Ukraine
 - Work format: remote; hybrid or office in Ukraine by arrangement
-- Availability: not actively looking
-- Languages: Ukrainian (native), English (B2, Upper-Intermediate)
+- Availability: not actively looking for a new job
+- Languages: Ukrainian (native), English (professional working proficiency: client CTO calls, on-site work in the US)
 - Contact: hello@hzinchenko.com
 
 ## Pages
@@ -22,8 +22,8 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 
 ## Now
 
-- Co-founder & lead engineer of a pre-launch consumer fintech product: a .NET 10 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
-- Part-time at Developex: backend lead on an AI chat for a B2B client, using MCP, plus the frontend.
+- Co-founder & lead engineer of a pre-launch consumer fintech product: a .NET 11 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
+- Part-time at Developex: building a .NET MCP server for a B2B client, used from the desktop AI chat its people already have (Claude, ChatGPT, Goose), plus the web frontend.
 
 ## Experience
 
@@ -47,11 +47,18 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 
 ## Open source
 
-- [Hlibz.EntityFrameworkCore.ModelRules](https://github.com/hlib-zinchenko/Hlibz.EntityFrameworkCore.ModelRules): a team's conventions, enforced on the EF Core model; the model fails to build, at startup or in a unit test, when an entity breaks one. 14 rules plus DDD aggregate boundaries, EF Core 8–10. [NuGet](https://www.nuget.org/packages/Hlibz.EntityFrameworkCore.ModelRules)
-- [Hlibz.TypeRules.Analyzers](https://github.com/hlib-zinchenko/Hlibz.TypeRules.Analyzers): Roslyn analyzers for the shape of a type, based on what it inherits or implements, configured in .editorconfig. [NuGet](https://www.nuget.org/packages/Hlibz.TypeRules.Analyzers)
-- [Hlibz.Redoc](https://github.com/hlib-zinchenko/Hlibz.Redoc): ReDoc API docs for ASP.NET Core: a dark theme and a document picker for Swashbuckle and Redoc.AspNetCore, or a standalone ReDoc 3 host with per-document authorization. [NuGet](https://www.nuget.org/packages/Hlibz.Redoc.AspNetCore)
-- [Hlibz.McpDocs.AspNetCore](https://github.com/hlib-zinchenko/Hlibz.McpDocs.AspNetCore): a ReDoc-style documentation page for an MCP server hosted in ASP.NET Core, generated from the tools, prompts and resources already registered. [NuGet](https://www.nuget.org/packages/Hlibz.McpDocs.AspNetCore)
+- [Hlibz.EntityFrameworkCore.ModelRules](https://github.com/hlib-zinchenko/Hlibz.EntityFrameworkCore.ModelRules): a team's conventions, enforced on the EF Core model; the model fails to build, at startup or in a unit test, when an entity breaks one. 14 rules plus DDD aggregate boundaries, EF Core 8–11. [NuGet](https://www.nuget.org/packages/Hlibz.EntityFrameworkCore.ModelRules)
+- [Hlibz.TypeRules.Analyzers](https://github.com/hlib-zinchenko/Hlibz.TypeRules.Analyzers): Roslyn analyzers for the shape of a type, based on what it inherits or implements, configured in .editorconfig, most with a code fix. [NuGet](https://www.nuget.org/packages/Hlibz.TypeRules.Analyzers)
+- [Hlibz.Redoc](https://github.com/hlib-zinchenko/Hlibz.Redoc): ReDoc 3 for ASP.NET Core, served by your own app: a "Try it" console, per-document authorization, a picker for several OpenAPI documents and no third-party requests; adapters bring a dark theme and the same picker to Swashbuckle and Redoc.AspNetCore pages. [NuGet](https://www.nuget.org/packages/Hlibz.Redoc.AspNetCore)
+- [Hlibz.McpDocs.AspNetCore](https://github.com/hlib-zinchenko/Hlibz.McpDocs.AspNetCore): a ReDoc-style documentation page for an MCP server hosted in ASP.NET Core, generated from the tools, prompts and resources already registered, with an opt-in try-it console. [NuGet](https://www.nuget.org/packages/Hlibz.McpDocs.AspNetCore)
 - [dotnet-guardrails](https://github.com/hlib-zinchenko/dotnet-guardrails): a strict, copy-able .NET setup: analyzers, style rules, type-shape rules and banned APIs that fail the build instead of waiting for code review, for humans and AI agents alike.
+- Building blocks for new APIs: smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All six run in the fintech product.
+  - [Hlibz.Results](https://github.com/hlib-zinchenko/Hlibz.Results): the Result pattern, with error codes and one error body for every failure.
+  - [Hlibz.UseCases](https://github.com/hlib-zinchenko/Hlibz.UseCases): one use case, one handler, called from HTTP endpoints, MCP tools, gRPC and jobs alike.
+  - [Hlibz.MinimalApi.Endpoints](https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints): one class per minimal API endpoint, mapped for you.
+  - [Hlibz.OpenApi](https://github.com/hlib-zinchenko/Hlibz.OpenApi): XML docs, strongly-typed IDs, validation 400s and auth locks in your OpenAPI document.
+  - [Hlibz.Paging](https://github.com/hlib-zinchenko/Hlibz.Paging): paging and sorting, where one EF Core call sorts, counts and loads the page.
+  - [Hlibz.XmlDocs](https://github.com/hlib-zinchenko/Hlibz.XmlDocs): XML doc comments as API descriptions, in the same words in OpenAPI and MCP tool schemas.
 
 ## Side projects
 
@@ -65,4 +72,4 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 - Testing: xUnit, Testcontainers, Moq
 - Integrations: Auth0, Stripe, Stream (delivery aggregators), Firebase, SendGrid, Plivo
 - Frontend: TypeScript, Vue.js (logic side), React (web and admin apps shipped with Claude Code)
-- AI: Claude Code agentic workflows, LLM-powered features
+- AI: Claude Code agentic workflows, MCP, LLM-powered features
