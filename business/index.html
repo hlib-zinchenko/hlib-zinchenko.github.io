@@ -58,7 +58,7 @@
       <ul class="now">
         <li>
           <strong>Co-founder &amp; lead engineer</strong> of a pre-launch consumer fintech product:
-          a .NET 11 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
+          a .NET 11 modular monolith with its own MCP server, plus a public site, web app and admin panel, built with an agentic Claude Code workflow.
         </li>
         <li>
           <strong>Part-time at Developex</strong>: building a .NET MCP server for a B2B client, used from the
@@ -151,9 +151,9 @@
           On the fintech product, agents write most of the code, so the rules live where an agent can't skip them:
           module boundaries enforced by project references, banned APIs and analyzers (my own TypeRules included) that
           break the build, and my own ModelRules guarding the EF Core model. Architecture guides, a glossary and ADRs
-          give the agent context, and I review every change.
+          give the agents context, they work in parallel in separate git worktrees, and I review every change.
         </p>
-        <p class="outcome">Backend, web and admin apps built by one engineer</p>
+        <p class="outcome">Backend, public site, web and admin apps built by one engineer</p>
       </article>
     </section>
 

@@ -22,7 +22,7 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 
 ## Now
 
-- Co-founder & lead engineer of a pre-launch consumer fintech product: a .NET 11 modular monolith with web and admin apps, built with an agentic Claude Code workflow.
+- Co-founder & lead engineer of a pre-launch consumer fintech product: a .NET 11 modular monolith with its own MCP server, plus a public site, web app and admin panel, built with an agentic Claude Code workflow.
 - Part-time at Developex: building a .NET MCP server for a B2B client, used from the desktop AI chat its people already have (Claude, ChatGPT, Goose), plus the web frontend.
 
 ## Experience
@@ -43,7 +43,7 @@ The homepage (https://hzinchenko.com/) is a deliberate 1990s-style parody full o
 - Rescuing a stalled rewrite: a restaurant POS platform mid-way through a Ruby-to-.NET rewrite, weeks before its release date, with no docs, hardcoded credentials, no foreign keys and nobody who could explain the business logic. Got the date moved to sort out requirements with the client, took over as backend lead, re-architected the backend into a modular monolith, delivered multi-tenancy and Auth0, and hired an engineer to stabilize the team. Brought to release readiness for a restaurant pilot.
 - Dashboards from 20 seconds to 1: occupancy dashboards for an office-space analytics product took 20 seconds over a few million sensor readings. The problem was what was stored, not how it was queried: dropped the data the dashboards never needed and added the indexes they did.
 - Halving the SMS bill: report notifications on an employee survey platform went out as 2–3 SMS segments each. Shortened the text and built a small base62 URL shortener, so every message fits in one segment: ~50–60% lower SMS cost.
-- Making AI-written code safe to ship: on the fintech product, agents write most of the code, so the rules live where an agent can't skip them: module boundaries enforced by project references, banned APIs and analyzers that break the build, and ModelRules guarding the EF Core model. Architecture guides, a glossary and ADRs give the agent context, and every change is reviewed. Backend, web and admin apps built by one engineer.
+- Making AI-written code safe to ship: on the fintech product, agents write most of the code, so the rules live where an agent can't skip them: module boundaries enforced by project references, banned APIs and analyzers that break the build, and ModelRules guarding the EF Core model. Architecture guides, a glossary and ADRs give the agents context, they work in parallel in separate git worktrees, and every change is reviewed. Backend, public site, web and admin apps built by one engineer.
 
 ## Open source
 
